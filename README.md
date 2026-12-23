@@ -1,4 +1,4 @@
-# Linkplay A98 / A31 ADevice API Inventory
+# Linkplay A98 / A31 Device API Inventory
 
 Analysis targets: `system/workdir/bin/boa` (HTTP entry point), `system/workdir/bin/rootApp` (main command dispatcher)
 
@@ -69,4 +69,18 @@ python a98_api.py getsyslog
 # Other commands are sent as-is
 python a98_api.py "setPlayerCmd:play"
 python a98_api.py "factory_nvram_get:Board_id"
+```
+```
+Usage:
+    python a98_api.py getStatusEx
+    python a98_api.py adb_shell_enable:1                 # enable USB RNDIS + adbd
+    python a98_api.py EnableTelnetd:
+    python a98_api.py getsyslog
+    python a98_api.py adb telnet status syslog           # aliases
+    python a98_api.py --host 10.10.10.254 status         # specify device IP
+    python a98_api.py --cert old status                  # use the old certificate
+    python a98_api.py --shell                            # interactive mode (one command per line)
+    python a98_api.py --raw status                       # also print response headers
+    python a98_api.py --http --port 80 status            # plaintext port 80 (when securemode=0)
+    python a98_api.py --full getsyslog                   # do not truncate output
 ```
