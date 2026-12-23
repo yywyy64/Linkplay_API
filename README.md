@@ -11,7 +11,7 @@ Analysis targets: `system/workdir/bin/boa` (HTTP entry point), `system/workdir/b
 | `http://<device-IP>/goform/getMvKillProcess` | boa-local special endpoint (kills the upgrade process together with the `BurningImage` state) |
 | UPnP / AirPlay / Spotify / BLE, etc. | Provided by a01controller / airplayd / btserver, etc.; not part of the httpapi command table |
 
-**The most useful command is ==adb_shell_enable:1==，It can open the ADB.[Only up 4.1.xxxxx]**
+**The most useful command is `adb_shell_enable:1`，It can open the ADB.[Only up 4.1.xxxxx]**
 
 Notes:
 
